@@ -1,0 +1,11 @@
+{
+  "mod.alive.name": "Alive",
+  "mod.alive.description": "A hardcore survival framework for NeoForge.",
+
+  "alive.configuration.title": "Alive Configs",
+  "alive.configuration.section.alive.common.toml": "Alive Configs",
+  "alive.configuration.section.alive.common.toml.title": "Alive Configs",
+  "alive.configuration.enable_damage_system": "Enable Damage System",
+  "alive.configuration.disabled_namespaces": "Disabled Namespaces",
+  "alive.configuration.max_vitality_loss_per_second": "Max Vitality Loss per Second"
+}

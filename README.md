@@ -1,25 +1,37 @@
+# Alive
 
-Installation information
-=======
+**English** | [简体中文](docs/README-zh.md)
 
-This template repository can be directly cloned to get you started with a new
-mod. Simply create a new repository cloned from this one, by following the
-instructions provided by [GitHub](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
+A hardcore survival framework for Minecraft 1.21.1 on NeoForge.
 
-Once you have your clone, simply open the repository in the IDE of your choice. The usual recommendation for an IDE is either IntelliJ IDEA or Eclipse.
+Alive extends the vanilla survival model — health, hunger, saturation and air — into a set of modular, data-driven systems: stamina, body temperature, thirst and hydration, nutrition, blood volume, body-part health, bleeding and infection, blood pressure and blood oxygen.
 
-If at any point you are missing libraries in your IDE, or you've run into problems you can
-run `gradlew --refresh-dependencies` to refresh the local cache. `gradlew clean` to reset everything 
-{this does not affect your code} and then start the process again.
+Every module can be toggled globally or per entity. Its numbers are defined by datapacks, its behaviour can be overridden from KubeJS at runtime, and Java/KJS APIs are exposed so other mods can feed in their own resources (mana, parkour stamina) or environment systems (Sable's sub-levels, high-altitude cold and low pressure).
 
-Mapping Names:
-============
-By default, the MDK is configured to use the official mapping names from Mojang for methods and fields 
-in the Minecraft codebase. These names are covered by a specific license. All modders should be aware of this
-license. For the latest license text, refer to the mapping file itself, or the reference copy here:
-https://github.com/NeoForged/NeoForm/blob/main/Mojang.md
+Alive ships mechanisms, APIs and a conservative example datapack — not gameplay content. Balance and style are left to modpacks.
 
-Additional Resources: 
-==========
-Community Documentation: https://docs.neoforged.net/  
-NeoForged Discord: https://discord.neoforged.net/
+## Features
+
+- **Modular** — every module is toggled independently and configured per entity.
+- **Data-driven** — modules, presets, body-part layouts, environmental effects and damage rules are all defined by datapacks.
+- **Expression engine** — numeric curves are composite expressions modelled on vanilla density functions, evaluated against per-tick snapshots and deterministic.
+- **Overridable** — environment sampling, module evaluation and HUD all expose both Java and KubeJS paths.
+- **Vitality model** — vanilla health is the overall vitality; modules affect it indirectly through vitality pressure, and death is still decided by vanilla.
+- **Conservative by default** — core modules work out of the box; advanced systems are disabled and only ship as examples.
+
+## Building
+
+```bash
+./gradlew build
+```
+
+Artifacts are written to `build/libs/`. Development requires JDK 21.
+
+## Documentation
+
+Design documents live in [`docs/`](docs/). Start with [`docs/README.md`](docs/README.md) (English index) or [`docs/README-zh.md`](docs/README-zh.md) (简体中文).
+
+## License
+
+- Project code: GNU General Public License v3.0, see [`LICENSE`](LICENSE).
+- Parts derived from the NeoForged MDK template: MIT, see [`TEMPLATE_LICENSE.txt`](TEMPLATE_LICENSE.txt).

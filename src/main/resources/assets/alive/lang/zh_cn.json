@@ -1,0 +1,11 @@
+{
+  "mod.alive.name": "生机",
+  "mod.alive.description": "面向 NeoForge 的硬核生存系统框架。",
+
+  "alive.configuration.title": "生机配置",
+  "alive.configuration.section.alive.common.toml": "生机配置",
+  "alive.configuration.section.alive.common.toml.title": "生机配置",
+  "alive.configuration.enable_damage_system": "启用伤害系统",
+  "alive.configuration.disabled_namespaces": "禁用的命名空间",
+  "alive.configuration.max_vitality_loss_per_second": "每秒最大生机损失"
+}
