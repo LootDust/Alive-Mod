@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "priority": 100,
+  "entities": ["minecraft:player"],
+  "modules": ["alive:thirst"]
+}

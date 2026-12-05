@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "max": { "type": "alive:constant", "value": 20 },
+  "decay": { "type": "alive:constant", "value": 0.002 },
+  "initial": { "type": "alive:constant", "value": 20 },
+  "thresholds": [
+    {
+      "id": "dehydrated",
+      "when": {
+        "type": "alive:lt",
+        "a": { "type": "alive:var", "name": "thirst.ratio" },
+        "b": { "type": "alive:constant", "value": 0.2 }
+      },
+      "cooldown": 40,
+      "effects": [
+        {
+          "type": "alive:mob_effect",
+          "effect": "minecraft:weakness",
+          "duration": 100,
+          "amplifier": 0
+        }
+      ]
+    }
+  ]
+}

@@ -37,6 +37,7 @@
 - 生机聚合（sum）+ 压力来源追踪 + 可选每秒上限
 - `MAX_HEALTH` 削减通道
 - `VitalsSnapshot` 统一数据源
+- HUD 布局系统：`assets/alive/hud/layout.json` + `RegisterGuiLayersEvent#wrapLayer` 平移原版条，见 `04-hud-layout.md`
 - `/alive simulate` 输出 N tick 推演
 
 **验收**

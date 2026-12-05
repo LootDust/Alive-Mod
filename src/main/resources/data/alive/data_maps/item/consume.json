@@ -1,0 +1,13 @@
+{
+  "values": {
+    "minecraft:potion": {
+      "modifiers": [
+        {
+          "module": "alive:thirst",
+          "op": "add",
+          "value": { "type": "alive:constant", "value": 5 }
+        }
+      ]
+    }
+  }
+}

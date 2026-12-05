@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "priority": 100,
+  "condition": {
+    "type": "alive:biome",
+    "biome": "#minecraft:is_cold"
+  },
+  "modifiers": [
+    {
+      "module": "alive:thirst",
+      "op": "add",
+      "value": { "type": "alive:constant", "value": -0.001 }
+    }
+  ]
+}
