@@ -6,7 +6,7 @@
 
 全职约 4–6 个月到 1.0；业余约 9–12 个月。Phase 0–2 即可发 0.x。
 
-## Phase 0 — 垂直切片（1–2 周）
+## Phase 0 — 垂直切片（已完成）
 
 **目标**：用最小的一个模块把全链路打通，验证架构。
 
@@ -25,6 +25,24 @@
 **风险**
 - 两阶段校验的时机：KJS 脚本与 datapack 加载顺序不固定，必须验证
 - 快照模型在单模块时看不出价值，要刻意留测试点
+
+**完工记录**
+
+实际交付：
+
+- 表达式引擎（树求值；扁平指令编译推迟到 Phase 1）
+- `alive:module` / `alive:profile` / `alive:effect` + `alive:consume` DataMap
+- 口渴模块、阈值 + `alive:mob_effect`、群系效果、消耗品效果
+- Attachment 状态、网络同步、HUD 水滴条、模块集合变更全量同步
+- 命令组：module list / get / get all / set / prune / reset / refresh / trace / simulate / export / validate / tick freeze|unfreeze|step|sprint
+- 中英本地化
+- KubeJS 插件骨架
+
+未完成（转入 Phase 1）：
+
+- `ServerEvents.highPriorityData` 示例
+- `/alive trace` 的生机压力来源（生机模型在 Phase 1）
+- 表达式扁平指令编译
 
 ## Phase 1 — 框架固化（2–3 周）
 

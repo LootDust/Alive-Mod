@@ -1,0 +1,1 @@
+com.lootdust.alive.compat.kubejs.AliveKubePlugin

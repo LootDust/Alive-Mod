@@ -35,6 +35,14 @@ repositories {
         name = 'aliyun-central'
         url = 'https://maven.aliyun.com/repository/central'
     }
+    maven {
+        name = 'latvian'
+        url = 'https://maven.latvian.dev/releases'
+    }
+    maven {
+        name = 'jitpack'
+        url = 'https://jitpack.io'
+    }
     // Add here additional repositories if required by some of the dependencies below.
 }
 
@@ -112,6 +120,11 @@ dependencies {
     // And its provides the option to then use net.minecraft as the group, and one of; client, server or joined as the module name, plus the game version as version.
     // For all intends and purposes: You can treat this dependency as if it is a normal library you would use.
     implementation "net.neoforged:neoforge:${neo_version}"
+
+    // KubeJS integration is compile-time only; the plugin is ignored when KubeJS is absent.
+    compileOnly "dev.latvian.mods:kubejs-neoforge:${kubejs_version}"
+    // Dev-runtime only, so runClient can load the plugin without shipping KubeJS.
+    localRuntime "dev.latvian.mods:kubejs-neoforge:${kubejs_version}"
 
     // Example optional mod dependency with JEI
     // The JEI API is declared for compile time use, while the full JEI artifact is used at runtime
